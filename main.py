@@ -100,7 +100,7 @@ def feature(
         # Save to SQLite
         save_plan_sqlite(req.programme, req.workload, req.mood, plan_text)
 
-        return plan
+        return {"plan": plan_text}
 
     except HTTPException:
         raise
